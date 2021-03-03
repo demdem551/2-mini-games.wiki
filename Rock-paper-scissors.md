@@ -1,0 +1,1 @@
+You obvioisly know where I'm going. This is normal rock paper scissors. If you get the number one, that means the AI chose Rock. If you get the number 2, that means the AI has chose paper. If you get a 3, that means the AI chose scissors.
