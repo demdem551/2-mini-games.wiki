@@ -1,0 +1,1 @@
+This mini-game is a Dice game where you press the B button to make a random number appear. You can use this for loads of things. Thats pretty much it.
